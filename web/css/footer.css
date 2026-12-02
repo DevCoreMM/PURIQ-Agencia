@@ -1,0 +1,353 @@
+.site-footer {
+    background: #202C28;
+    color: #F7F5F0;
+
+    padding: 75px 0 0;
+
+    font-family: "DM Sans", sans-serif;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.4fr;
+
+    gap: 50px;
+
+    padding-bottom: 65px;
+}
+
+
+/* MARCA */
+
+.footer-brand img {
+    width: 150px;
+    height: auto;
+
+    display: block;
+
+    margin-bottom: 22px;
+}
+
+.footer-brand p {
+    color: #d8d3ca;
+
+    font-size: 15px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+
+/* COLUMNAS */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-column h3 {
+    color: #ffffff;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin: 0 0 22px;
+
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.footer-column a {
+    color: #d8d3ca;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    margin-bottom: 12px;
+
+    transition: color 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #C87955;
+}
+
+
+/* CONTACTO */
+
+.footer-contact p {
+    color: #d8d3ca;
+
+    font-size: 14px;
+
+    margin: 0 0 12px;
+}
+
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    padding: 25px 0;
+
+    border-top: 1px solid rgba(247, 245, 240, 0.15);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-bottom p {
+    color: #aaa69f;
+
+    font-size: 12px;
+
+    margin: 0;
+}
+
+
+/* REDES */
+
+.footer-social {
+    display: flex;
+    gap: 25px;
+}
+
+.footer-social a {
+    color: #d8d3ca;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #C87955;
+}
+/* ========================================
+   BOTÓN RECLAMOS
+======================================== */
+
+.site-footer .footer-column a.btn-footer-reclamos {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    width: 205px;
+    min-height: 48px;
+    box-sizing: border-box;
+    padding: 10px 14px;
+    margin: 8px 0 12px;
+
+    background-color: #C87955;
+    color: #FFFFFF;
+    border: 1px solid #C87955;
+    border-radius: 7px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    animation: reclamosEntrada 0.7s ease both;
+
+    transition: background-color 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.site-footer .footer-column a.btn-footer-reclamos:hover {
+    background-color: #B56845;
+    color: #FFFFFF;
+    border-color: #B56845;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(200, 121, 85, 0.3);
+}
+
+.site-footer .btn-reclamos-flecha {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 27px;
+    height: 27px;
+
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 50%;
+    font-size: 17px;
+
+    transition: transform 0.3s ease;
+}
+
+.site-footer .btn-footer-reclamos:hover .btn-reclamos-flecha {
+    transform: translate(2px, -2px);
+}
+
+.site-footer .btn-footer-reclamos:focus-visible {
+    outline: 2px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+@keyframes reclamosEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-footer .btn-footer-reclamos {
+        animation: none;
+        transition: none;
+    }
+
+    .site-footer .btn-reclamos-flecha {
+        transition: none;
+    }
+}
+
+/* ========================================
+   RESPONSIVE DEL FOOTER PURIQ
+======================================== */
+
+/* Evita que el contenido desborde sus columnas */
+.site-footer,
+.footer-container,
+.footer-column,
+.footer-brand,
+.footer-bottom {
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+.footer-container > *,
+.footer-bottom > * {
+    min-width: 0;
+}
+
+.footer-brand img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Botón de reclamos adaptable */
+.site-footer .footer-column a.btn-footer-reclamos {
+    width: 100%;
+    max-width: 230px;
+    min-width: 0;
+    gap: 8px;
+    overflow-wrap: anywhere;
+}
+
+.site-footer .btn-footer-reclamos > span:first-child {
+    min-width: 0;
+}
+
+/* Tablets y pantallas medianas */
+@media (max-width: 1000px) {
+    .site-footer {
+        padding-top: 55px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 40px 30px;
+        padding-bottom: 45px;
+    }
+
+    .footer-bottom {
+        gap: 20px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+    .site-footer {
+        padding-top: 40px;
+    }
+
+    .footer-container {
+        width: 90%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        padding-bottom: 35px;
+    }
+
+    .footer-brand img {
+        width: 130px;
+    }
+
+    .footer-column h3 {
+        margin-bottom: 16px;
+    }
+
+    .footer-column a {
+        overflow-wrap: anywhere;
+    }
+
+    .site-footer .footer-column a.btn-footer-reclamos {
+        width: 100%;
+        max-width: 280px;
+        min-height: 48px;
+        justify-content: space-between;
+    }
+
+    .footer-bottom {
+        width: 90%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+        padding: 22px 0;
+    }
+
+    .footer-bottom p {
+        line-height: 1.7;
+        overflow-wrap: anywhere;
+    }
+
+    .footer-social {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px 20px;
+    }
+}
+
+/* Celulares muy pequeños */
+@media (max-width: 360px) {
+    .footer-container,
+    .footer-bottom {
+        width: 92%;
+    }
+
+    .site-footer .footer-column a.btn-footer-reclamos {
+        max-width: 100%;
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .site-footer .btn-reclamos-flecha {
+        width: 24px;
+        height: 24px;
+        flex-shrink: 0;
+    }
+}

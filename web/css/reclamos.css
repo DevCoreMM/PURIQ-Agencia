@@ -1,0 +1,541 @@
+/* =========================================
+   PURIQ - LIBRO DE RECLAMACIONES
+========================================= */
+
+.reclamos-page {
+    background: #F7F5F0;
+    color: #202C28;
+    font-family: "DM Sans", sans-serif;
+    overflow: hidden;
+}
+
+/* HERO */
+
+.reclamos-hero {
+    position: relative;
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 6%;
+    box-sizing: border-box;
+    text-align: center;
+    color: #F7F5F0;
+    background:
+        radial-gradient(ellipse at 15% 20%,
+            rgba(200, 121, 85, 0.18), transparent 45%),
+        linear-gradient(135deg, #202C28, #293B34 60%, #202C28);
+}
+
+.reclamos-hero::before,
+.reclamos-hero::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(247, 245, 240, 0.12);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.reclamos-hero::before {
+    width: 420px;
+    height: 420px;
+    top: -250px;
+    right: -70px;
+}
+
+.reclamos-hero::after {
+    width: 300px;
+    height: 300px;
+    bottom: -220px;
+    left: -60px;
+}
+
+.reclamos-hero-contenido {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    animation: aparecerReclamos 0.8s ease both;
+}
+
+.reclamos-etiqueta {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #D99A78;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.reclamos-hero h1 {
+    margin: 0 0 18px;
+    color: #F7F5F0;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 5vw, 62px);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+.reclamos-hero h1 span {
+    color: #D99A78;
+}
+
+.reclamos-hero p {
+    max-width: 590px;
+    margin: 0 auto;
+    color: #D8D3CA;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.reclamos-linea {
+    width: 55px;
+    height: 3px;
+    margin: 28px auto 0;
+    background: #C87955;
+    border-radius: 5px;
+    animation: ampliarLinea 0.8s ease 0.3s both;
+}
+
+/* CONTENEDOR */
+
+.reclamos-contenedor {
+    position: relative;
+    width: 90%;
+    max-width: 1000px;
+    margin: -30px auto 90px;
+    padding: 45px;
+    box-sizing: border-box;
+    background: #FFFFFF;
+    border: 1px solid rgba(32, 44, 40, 0.06);
+    border-radius: 12px;
+    box-shadow: 0 20px 65px rgba(32, 44, 40, 0.09);
+    animation: aparecerReclamos 0.8s ease 0.15s both;
+}
+
+.reclamos-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 38px;
+}
+
+.reclamos-numero {
+    color: #B56845;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.reclamos-intro h2 {
+    margin: 12px 0 10px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 500;
+}
+
+.reclamos-intro p {
+    margin: 0;
+    color: #777C76;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.reclamos-sello {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-width: 105px;
+    min-height: 85px;
+    padding: 12px;
+    box-sizing: border-box;
+    color: #F7F5F0;
+    background: #202C28;
+    border-radius: 8px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.sello-icono {
+    color: #D99A78;
+    font-size: 27px;
+}
+
+/* TÍTULOS DE SECCIÓN */
+
+.reclamos-seccion-titulo {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.reclamos-seccion-titulo > span {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    color: #FFFFFF;
+    background: #202C28;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.reclamos-seccion-titulo h3 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.reclamos-seccion-titulo p {
+    margin: 0;
+    color: #858780;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.reclamos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px 20px;
+}
+
+.campo-reclamo {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.campo-completo {
+    grid-column: 1 / -1;
+}
+
+.campo-reclamo label {
+    color: #303B35;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.campo-reclamo input,
+.campo-reclamo select,
+.campo-reclamo textarea {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    color: #202C28;
+    background: #FBFAF7;
+    border: 1px solid #E4E3DC;
+    border-radius: 6px;
+    outline: none;
+    font: inherit;
+    font-size: 13px;
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.campo-reclamo input,
+.campo-reclamo select {
+    min-height: 46px;
+}
+
+.campo-reclamo textarea {
+    min-height: 120px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.campo-reclamo input::placeholder,
+.campo-reclamo textarea::placeholder {
+    color: #A5A59D;
+}
+
+.campo-reclamo input:focus,
+.campo-reclamo select:focus,
+.campo-reclamo textarea:focus {
+    background: #FFFFFF;
+    border-color: #C87955;
+    box-shadow: 0 0 0 3px rgba(200, 121, 85, 0.12);
+}
+
+.campo-reclamo small {
+    color: #858780;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.contador-texto {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #858780;
+    font-size: 11px;
+}
+
+.contador-texto span:last-child {
+    flex-shrink: 0;
+    color: #B56845;
+    font-weight: 600;
+}
+
+/* SEPARADOR */
+
+.reclamos-separador {
+    height: 1px;
+    margin: 38px 0;
+    background: #EAE9E2;
+}
+
+/* AVISO */
+
+.reclamos-nota {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 18px;
+    background: #F8F3ED;
+    border-left: 3px solid #C87955;
+    border-radius: 4px;
+}
+
+.nota-icono {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    color: #FFFFFF;
+    background: #C87955;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.reclamos-nota p {
+    margin: 0;
+    color: #625F57;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* CONFIRMACIÓN */
+
+.reclamos-checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 25px;
+    color: #555A54;
+    font-size: 12px;
+    line-height: 1.7;
+    cursor: pointer;
+}
+
+.reclamos-checkbox input {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    margin-top: 2px;
+    accent-color: #C87955;
+}
+
+/* BOTÓN ENVIAR */
+
+.btn-enviar-reclamo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    width: 100%;
+    min-height: 55px;
+    margin-top: 28px;
+    padding: 10px 12px 10px 22px;
+    color: #FFFFFF;
+    background: #202C28;
+    border: 1px solid #202C28;
+    border-radius: 6px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.btn-enviar-reclamo:hover {
+    background: #30473D;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(32, 44, 40, 0.17);
+}
+
+.btn-enviar-flecha {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    color: #FFFFFF;
+    background: #C87955;
+    border-radius: 5px;
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.btn-enviar-reclamo:hover .btn-enviar-flecha {
+    transform: translate(2px, -2px);
+}
+
+.reclamos-privacidad {
+    margin: 15px 0 0;
+    color: #858780;
+    font-size: 11px;
+    text-align: center;
+}
+
+/* ANIMACIONES */
+
+@keyframes aparecerReclamos {
+    from {
+        opacity: 0;
+        transform: translateY(22px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes ampliarLinea {
+    from {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+    to {
+        opacity: 1;
+        transform: scaleX(1);
+    }
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .reclamos-hero {
+        min-height: 300px;
+        padding: 55px 6%;
+    }
+
+    .reclamos-etiqueta {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .reclamos-contenedor {
+        width: 94%;
+        margin-bottom: 55px;
+        padding: 30px 24px;
+    }
+
+    .reclamos-intro {
+        align-items: flex-start;
+    }
+
+    .reclamos-sello {
+        min-width: 85px;
+        min-height: 75px;
+    }
+
+    .reclamos-grid {
+        gap: 20px 14px;
+    }
+}
+
+/* MÓVIL */
+
+@media (max-width: 520px) {
+    .reclamos-hero {
+        min-height: 280px;
+        padding: 45px 20px;
+    }
+
+    .reclamos-hero h1 {
+        font-size: 37px;
+    }
+
+    .reclamos-hero p {
+        font-size: 13px;
+    }
+
+    .reclamos-contenedor {
+        width: 92%;
+        margin-top: -20px;
+        padding: 25px 18px;
+        border-radius: 9px;
+    }
+
+    .reclamos-intro {
+        gap: 12px;
+    }
+
+    .reclamos-intro h2 {
+        font-size: 25px;
+    }
+
+    .reclamos-intro p {
+        font-size: 12px;
+    }
+
+    .reclamos-sello {
+        min-width: 65px;
+        min-height: 65px;
+        flex-direction: column;
+        gap: 2px;
+        padding: 7px;
+        font-size: 10px;
+    }
+
+    .sello-icono {
+        font-size: 20px;
+    }
+
+    .reclamos-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .campo-completo {
+        grid-column: auto;
+    }
+
+    .reclamos-seccion-titulo h3 {
+        font-size: 15px;
+    }
+
+    .reclamos-separador {
+        margin: 28px 0;
+    }
+
+    .contador-texto {
+        font-size: 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reclamos-hero-contenido,
+    .reclamos-contenedor,
+    .reclamos-linea,
+    .btn-enviar-reclamo {
+        animation: none;
+        transition: none;
+    }
+}

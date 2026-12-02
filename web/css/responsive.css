@@ -1,0 +1,309 @@
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .main-nav {
+        gap: 20px;
+    }
+
+    .main-nav a {
+        font-size: 13px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1.5fr 1fr 1fr;
+    }
+
+    .footer-contact {
+        grid-column: span 3;
+    }
+
+}
+
+
+/* =========================================
+   TABLET / MÓVIL
+========================================= */
+
+@media (max-width: 900px) {
+
+    .main-nav {
+        display: none;
+    }
+
+    .account-link {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .header-container {
+        height: 80px;
+    }
+
+    .brand img {
+        width: 130px;
+    }
+
+    .puriq-hero {
+        min-height: 650px;
+    }
+
+    .registro-banner {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+}
+
+
+/* =========================================
+   MÓVIL
+========================================= */
+
+@media (max-width: 600px) {
+
+    .header-container {
+        width: 88%;
+    }
+
+    .brand img {
+        width: 120px;
+    }
+
+    .mobile-menu {
+        width: 88%;
+    }
+
+
+    /* HERO */
+
+    .puriq-hero {
+        min-height: 620px;
+
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        width: 88%;
+    }
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-label {
+        font-size: 10px;
+
+        letter-spacing: 2px;
+    }
+
+    .registro-banner {
+        max-width: 100%;
+
+        padding: 18px;
+    }
+
+
+    /* SECCIONES */
+
+    .travel-safe,
+    .popular-packages {
+        padding: 80px 0;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .travel-image {
+        height: 280px;
+    }
+
+
+    /* FEATURES */
+
+    .feature {
+        min-height: 220px;
+
+        border-right: none;
+
+        border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+
+    .feature:last-child {
+        border-bottom: none;
+    }
+
+
+    /* PAQUETES */
+
+    .package-image {
+        height: 260px;
+    }
+
+
+    /* CTA */
+
+    .puriq-cta {
+        min-height: 480px;
+    }
+
+    .cta-content {
+        width: 88%;
+    }
+
+
+    /* FOOTER */
+
+    .footer-container {
+        width: 88%;
+
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding-bottom: 45px;
+    }
+
+    .footer-contact {
+        grid-column: auto;
+    }
+
+    .footer-bottom {
+        width: 88%;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 18px;
+    }
+
+}
+
+
+/* =========================================
+   MÓVILES PEQUEÑOS
+========================================= */
+
+@media (max-width: 400px) {
+
+    .brand img {
+        width: 110px;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .section-heading h2 {
+        font-size: 36px;
+    }
+
+    .travel-text {
+        padding: 25px;
+    }
+
+    .package-content {
+        padding: 25px;
+    }
+
+    .footer-social {
+        gap: 15px;
+    }
+
+}
+
+/* =========================================
+   DESTINOS - TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .destinations-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   DESTINOS - MÓVIL
+========================================= */
+
+@media (max-width: 700px) {
+
+    .destinos-hero {
+        min-height: 430px;
+    }
+
+    .destinos-hero-content {
+        width: 88%;
+    }
+
+    .destinos-hero-content h1 {
+        font-size: 48px;
+    }
+
+    .destinos-section {
+        padding: 80px 0;
+    }
+
+    .destinations-grid {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .destination-image {
+        height: 280px;
+    }
+
+    .destination-content {
+        padding: 27px;
+    }
+
+    .destination-content p {
+        min-height: auto;
+    }
+
+    .destinos-cta {
+        min-height: 430px;
+    }
+
+    .destinos-cta-content {
+        width: 88%;
+    }
+
+}
+
+
+/* =========================================
+   MÓVIL PEQUEÑO
+========================================= */
+
+@media (max-width: 400px) {
+
+    .destinos-hero-content h1 {
+        font-size: 42px;
+    }
+
+    .destination-image {
+        height: 240px;
+    }
+
+    .destination-content h3 {
+        font-size: 28px;
+    }
+
+}

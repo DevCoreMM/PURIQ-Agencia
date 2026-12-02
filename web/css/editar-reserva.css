@@ -1,0 +1,605 @@
+
+/* =========================================
+   PURIQ - EDITAR RESERVA
+========================================= */
+
+:root {
+    --editar-verde: #34483F;
+    --editar-verde-oscuro: #20352E;
+    --editar-terracota: #A65D45;
+    --editar-terracota-claro: #C87955;
+    --editar-crema: #F7F5F0;
+    --editar-blanco: #FFFFFF;
+    --editar-texto: #171717;
+    --editar-gris: #6B6B6B;
+    --editar-borde: #E5DFD6;
+}
+
+
+/* =========================================
+   HERO PRINCIPAL
+========================================= */
+
+.editar-hero {
+    min-height: 300px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 65px 5%;
+
+    background: linear-gradient(
+        135deg,
+        #20352E,
+        #34483F
+    );
+
+    color: #ffffff;
+}
+
+.editar-hero-content {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+}
+
+.editar-hero .section-label {
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    color: #D49A80;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 3px;
+}
+
+.editar-hero h1 {
+    margin: 0 0 20px;
+
+    color: #ffffff;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(40px, 5vw, 65px);
+    font-weight: 400;
+
+    line-height: 1.15;
+}
+
+.editar-hero p {
+    max-width: 650px;
+
+    margin: 0;
+
+    color: #D9DFDB;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   CONTENEDOR PRINCIPAL
+========================================= */
+
+.editar-section {
+    padding: 65px 20px 90px;
+
+    background: var(--editar-crema);
+}
+
+.editar-container {
+    width: 100%;
+    max-width: 850px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   TARJETA DEL FORMULARIO
+========================================= */
+
+.editar-card {
+    padding: 45px;
+
+    background: var(--editar-blanco);
+
+    border: 1px solid var(--editar-borde);
+    border-radius: 12px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.editar-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid var(--editar-borde);
+}
+
+.editar-card-header .section-label {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    color: var(--editar-terracota);
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+.editar-card-header h2 {
+    margin: 0;
+
+    color: var(--editar-verde);
+
+    font-family: "Playfair Display", serif;
+    font-size: 36px;
+    font-weight: 500;
+}
+
+
+/* =========================================
+   ESTADO DE LA RESERVA
+========================================= */
+
+.editar-estado {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 8px 16px;
+
+    background: #FFF3D6;
+    color: #805600;
+
+    border: 1px solid #F0DCAC;
+    border-radius: 30px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   CAMPOS DEL FORMULARIO
+========================================= */
+
+.editar-campo {
+    margin-bottom: 24px;
+}
+
+.editar-campo label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: var(--editar-texto);
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.editar-card .form-control,
+.editar-card .form-select {
+    min-height: 52px;
+
+    padding: 12px 16px;
+
+    background-color: #FCFBF8;
+    color: var(--editar-texto);
+
+    border: 1px solid #DAD6CE;
+    border-radius: 6px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.editar-card .form-select {
+    padding-right: 36px;
+}
+
+.editar-card .form-control:focus,
+.editar-card .form-select:focus {
+    background-color: #ffffff;
+
+    border-color: var(--editar-terracota);
+
+    box-shadow:
+        0 0 0 3px rgba(166, 93, 69, 0.13);
+
+    outline: none;
+}
+
+
+/* =========================================
+   ALIMENTACION - CHECKBOX
+========================================= */
+
+.editar-card .form-check {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    min-height: 58px;
+
+    padding: 16px;
+
+    background: #F7F5F0;
+
+    border: 1px solid var(--editar-borde);
+    border-radius: 6px;
+}
+
+.editar-card .form-check-input {
+    float: none;
+
+    width: 19px;
+    height: 19px;
+
+    flex-shrink: 0;
+
+    margin: 0;
+
+    cursor: pointer;
+}
+
+.editar-card .form-check-input:checked {
+    background-color: var(--editar-verde);
+
+    border-color: var(--editar-verde);
+}
+
+.editar-card .form-check-input:focus {
+    border-color: var(--editar-verde);
+
+    box-shadow:
+        0 0 0 3px rgba(52, 72, 63, 0.15);
+}
+
+.editar-card .form-check-label {
+    margin: 0;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+
+/* =========================================
+   RESUMEN DEL PRECIO
+========================================= */
+
+.editar-resumen {
+    margin-top: 15px;
+    margin-bottom: 30px;
+
+    padding: 32px;
+
+    background: linear-gradient(
+        135deg,
+        #20352E,
+        #34483F
+    );
+
+    color: #ffffff;
+
+    border-radius: 10px;
+}
+
+.editar-resumen .section-label {
+    display: inline-block;
+
+    margin-bottom: 25px;
+
+    color: #D49A80;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+.editar-resumen-fila {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    margin-bottom: 17px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+}
+
+.editar-resumen-fila span {
+    color: #D9DFDB;
+}
+
+.editar-resumen-fila strong {
+    color: #ffffff;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    text-align: right;
+}
+
+.editar-resumen hr {
+    margin: 25px 0;
+
+    border-color: #D9DFDB;
+
+    opacity: 0.3;
+}
+
+.editar-resumen h3 {
+    margin: 10px 0 15px;
+
+    color: #ffffff;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 500;
+}
+
+.editar-resumen small {
+    display: block;
+
+    color: #D9DFDB;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.editar-acciones {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.editar-btn-cancelar,
+.editar-btn-guardar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    min-height: 52px;
+
+    padding: 15px 25px;
+
+    border-radius: 5px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* Boton cancelar */
+
+.editar-btn-cancelar {
+    background: #ffffff;
+    color: var(--editar-verde);
+
+    border: 1px solid var(--editar-verde);
+}
+
+.editar-btn-cancelar:hover {
+    background: #F0F3F0;
+    color: var(--editar-verde);
+
+    transform: translateY(-2px);
+}
+
+
+/* Boton guardar */
+
+.editar-btn-guardar {
+    background: var(--editar-terracota);
+    color: #ffffff;
+
+    border: 1px solid var(--editar-terracota);
+
+    cursor: pointer;
+}
+
+.editar-btn-guardar:hover:not(:disabled) {
+    background: #8B4935;
+    color: #ffffff;
+
+    transform: translateY(-2px);
+}
+
+.editar-btn-guardar:disabled {
+    background: #A5A5A5;
+
+    border-color: #A5A5A5;
+
+    cursor: not-allowed;
+
+    opacity: 0.7;
+}
+
+.editar-btn-cancelar:focus-visible,
+.editar-btn-guardar:focus-visible {
+    outline: 3px solid #D49A80;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   MENSAJES DE ERROR
+========================================= */
+
+.editar-card .alert {
+    margin-bottom: 25px;
+
+    border-radius: 6px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   RESPONSIVE - TABLETAS
+========================================= */
+
+@media (max-width: 768px) {
+
+    .editar-hero {
+        min-height: 260px;
+
+        padding: 55px 25px;
+    }
+
+    .editar-hero h1 {
+        font-size: 45px;
+    }
+
+    .editar-section {
+        padding: 45px 20px 65px;
+    }
+
+    .editar-card {
+        padding: 30px;
+    }
+
+    .editar-resumen {
+        padding: 25px;
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE - CELULARES
+========================================= */
+
+@media (max-width: 576px) {
+
+    .editar-hero {
+        min-height: 240px;
+
+        padding: 45px 20px;
+    }
+
+    .editar-hero h1 {
+        font-size: 39px;
+    }
+
+    .editar-hero p {
+        font-size: 15px;
+    }
+
+    .editar-section {
+        padding: 30px 15px 50px;
+    }
+
+    .editar-card {
+        padding: 22px 18px;
+
+        border-radius: 8px;
+    }
+
+    .editar-card-header {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 12px;
+    }
+
+    .editar-card-header h2 {
+        font-size: 30px;
+    }
+
+    .editar-resumen {
+        padding: 22px 18px;
+    }
+
+    .editar-resumen-fila {
+        font-size: 13px;
+    }
+
+    .editar-resumen-fila strong {
+        font-size: 14px;
+    }
+
+    .editar-acciones {
+        flex-direction: column-reverse;
+
+        gap: 12px;
+    }
+
+    .editar-btn-cancelar,
+    .editar-btn-guardar {
+        width: 100%;
+    }
+}
+
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .editar-card .form-control,
+    .editar-card .form-select,
+    .editar-btn-cancelar,
+    .editar-btn-guardar {
+        transition: none;
+    }
+
+    .editar-btn-cancelar:hover,
+    .editar-btn-guardar:hover:not(:disabled) {
+        transform: none;
+    }
+}
